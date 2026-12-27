@@ -9,6 +9,7 @@
   "main": "src/cli.js",
   "files": [
     "bin/",
+    "dist/",
     "src/",
     "sites.json",
     "affiliate-rules.json",
@@ -25,6 +26,8 @@
     "node": ">=18"
   },
   "scripts": {
+    "build": "node scripts/build.js --obfuscate",
+    "build:min": "node scripts/build.js",
     "test": "node --test test/"
   },
   "author": "Anthony Atencio / ElementX Corporation",
@@ -46,5 +49,9 @@
     "seo",
     "cli"
   ],
-  "private": false
+  "private": false,
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "javascript-obfuscator": "5.12.3"
+  }
 }
