@@ -1,0 +1,248 @@
+ElementX Source-Available License v1.0 (Free Personal Use)
+
+Copyright (c) 2026 Anthony Atencio / ElementX Corporation. All rights reserved except as granted in this License.
+Unauthorized copying or redistribution is prohibited.
+
+NOTE: This is a proprietary, source-available license. It is NOT an open source
+license and the Software is NOT open source software.
+NOTA: Esta es una licencia propietaria de código disponible. NO es una licencia
+de código abierto y el Software NO es software de código abierto.
+
+======================================================================
+PLAIN SUMMARY / RESUMEN SIMPLE (non-binding; the full terms below control)
+======================================================================
+
+ESPAÑOL
+  Puedes: ejecutar y leer este software gratis, para uso personal y no comercial,
+  y para auditar tus propios sitios web. Puedes modificarlo en privado para ti.
+  No puedes (sin licencia escrita): redistribuirlo ni publicarlo (ni tus copias
+  modificadas), venderlo, sublicenciarlo o alquilarlo, ofrecerlo como servicio
+  alojado, incluirlo en un producto comercial, quitar los avisos de copyright,
+  NOTICE o marcas, usar los nombres del titular para dar a entender respaldo,
+  usarlo para entrenar modelos comerciales o crear productos competidores, ni
+  aplicar ingeniería inversa a la compilación minificada para eludir esta licencia
+  (en la medida que la ley lo permita). Las bifurcaciones (forks) en GitHub para
+  ver el código o enviar Pull Requests están permitidas según los Términos de GitHub.
+  Software "TAL CUAL", sin garantías. Ley aplicable: República de Panamá.
+
+ENGLISH
+  You may: run and read this software for free, for personal non-commercial use
+  and to audit your own websites. You may modify it privately for yourself.
+  You may not (without a written license): redistribute or publish it (or your
+  modified copies), sell, sublicense or rent it, offer it as a hosted service,
+  include it in a commercial product, remove copyright/NOTICE/trademark notices,
+  use the licensor's names to imply endorsement, use it to train commercial
+  models or build competing products, or reverse engineer the distributed
+  minified build to circumvent this License (to the extent the law permits).
+  GitHub forks for viewing the code or submitting Pull Requests are allowed as
+  per the GitHub Terms of Service. Software is provided "AS IS", no warranty.
+  Governing law: Republic of Panama.
+
+======================================================================
+FULL TERMS / TÉRMINOS COMPLETOS
+======================================================================
+
+----------------------------------------------------------------------
+ENGLISH
+----------------------------------------------------------------------
+
+1. Definitions.
+   "Licensor" means Anthony Atencio / ElementX Corporation (Panama).
+   "Software" means the "affiliate-link-auditor" program, its source code,
+   documentation, data files and any build or distributed form of them
+   (including any minified or obfuscated build), and all copies thereof.
+   "You" means the individual exercising rights under this License.
+   "Personal Non-Commercial Use" means use by a natural person for their own
+   private purposes, including auditing websites that You own or that You are
+   expressly authorized to audit, without charging third parties and without
+   using the Software or its output to provide a paid service to others or in
+   the course of a business.
+
+2. Grant. Subject to Your compliance with this License, the Licensor grants You
+   a free, non-exclusive, non-transferable, non-sublicensable, revocable license
+   to (a) run the Software and (b) read the source code, in each case solely for
+   Personal Non-Commercial Use and for auditing Your own sites. You may make
+   private personal modifications for Your own use, and the copies needed to
+   exercise these rights, provided that this License and all notices remain with
+   them and that You do not share or publish those modifications.
+
+3. Restrictions. Without a separate written license signed by the Licensor, You
+   must not:
+   (a) redistribute, publish, post, mirror or otherwise make available the
+       Software or any modified copy or derivative of it to any third party
+       (creating GitHub forks solely for viewing or for submitting Pull Requests,
+       as allowed by the GitHub Terms of Service, is not prohibited by this
+       clause);
+   (b) sell, sublicense, rent, lease, lend or otherwise commercialize the
+       Software;
+   (c) offer the Software, or its functionality, as a hosted or managed service,
+       or include it in or bundle it with any commercial product or service;
+   (d) remove, alter or obscure any copyright, NOTICE, license or trademark
+       notice contained in or displayed by the Software;
+   (e) use the names, logos or trademarks of the Licensor to state or imply
+       endorsement or affiliation, except for nominative use as described in
+       TRADEMARKS.md;
+   (f) use the Software, its source code or its output to train, fine-tune or
+       evaluate commercial machine-learning models, or to develop a product or
+       service that competes with the Software;
+   (g) to the extent permitted by applicable law, reverse engineer, decompile,
+       disassemble or de-obfuscate any minified or obfuscated build of the
+       Software distributed by the Licensor, in order to circumvent the terms of
+       this License;
+   (h) use the Software to audit, probe or load websites that You do not own and
+       are not authorized to audit, or in violation of USAGE_POLICY.md.
+
+4. Ownership. The Software is licensed, not sold. The Licensor retains all
+   right, title and interest, including all intellectual property rights, in the
+   Software. No rights are granted except those expressly stated in this License.
+
+5. Feedback. If You provide suggestions, bug reports, patches or other feedback,
+   You grant the Licensor a perpetual, irrevocable, worldwide, royalty-free,
+   transferable and sublicensable license to use, modify and incorporate it into
+   the Software and other products without obligation to You. See also
+   CONTRIBUTING.md.
+
+6. Disclaimer of warranty. THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE",
+   WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND
+   NON-INFRINGEMENT. Audit results may contain false positives or negatives.
+
+7. Limitation of liability. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR
+   SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR
+   PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, REVENUE, DATA OR GOODWILL, ARISING
+   OUT OF OR RELATED TO THE SOFTWARE OR THIS LICENSE, EVEN IF ADVISED OF THEIR
+   POSSIBILITY. THE LICENSOR'S TOTAL LIABILITY SHALL NOT EXCEED THE AMOUNT YOU
+   PAID FOR THE SOFTWARE, WHICH IS ZERO. You are solely responsible for how You
+   use the Software, including compliance with the terms of any website,
+   affiliate program or law that applies to Your use.
+
+8. Termination. This License terminates automatically, without notice, if You
+   breach any of its terms. The Licensor may also revoke it at any time by
+   written notice, effective for future use. Upon termination You must stop using
+   the Software and delete all copies, including modified copies. Sections 3 to
+   7 and 9 to 12 survive termination.
+
+9. Governing law and courts. This License is governed by the laws of the
+   Republic of Panama. The courts of Panama City, Republic of Panama, have
+   exclusive jurisdiction over any dispute arising from it, without prejudice to
+   mandatory consumer-protection rules that cannot be waived.
+
+10. Entire agreement. This License, together with NOTICE, TRADEMARKS.md and
+    USAGE_POLICY.md, is the entire agreement between You and the Licensor
+    regarding the Software and supersedes prior understandings about it.
+
+11. Severability. If any provision is held unenforceable, it shall be enforced to
+    the maximum extent permissible and the remaining provisions remain in force.
+
+12. Commercial and other licenses. To request rights not granted here (for
+    example commercial use or redistribution), see LICENSING.md. No waiver is
+    effective unless in writing and signed by the Licensor.
+
+----------------------------------------------------------------------
+ESPAÑOL
+----------------------------------------------------------------------
+
+1. Definiciones.
+   "Licenciante" significa Anthony Atencio / ElementX Corporation (Panamá).
+   "Software" significa el programa "affiliate-link-auditor", su código fuente,
+   documentación, archivos de datos y cualquier compilación o forma distribuida
+   de los mismos (incluida cualquier compilación minificada u ofuscada), y todas
+   sus copias.
+   "Usted" significa la persona física que ejerce derechos bajo esta Licencia.
+   "Uso Personal No Comercial" significa el uso por una persona física para sus
+   propios fines privados, incluida la auditoría de sitios web que Usted posee o
+   que está expresamente autorizado a auditar, sin cobrar a terceros y sin usar
+   el Software ni sus resultados para prestar un servicio de pago a otros ni en
+   el curso de una actividad empresarial.
+
+2. Concesión. Sujeto al cumplimiento de esta Licencia, el Licenciante le concede
+   una licencia gratuita, no exclusiva, intransferible, no sublicenciable y
+   revocable para (a) ejecutar el Software y (b) leer el código fuente, en ambos
+   casos únicamente para Uso Personal No Comercial y para auditar sus propios
+   sitios. Usted puede hacer modificaciones personales privadas para su propio
+   uso y las copias necesarias para ejercer estos derechos, siempre que esta
+   Licencia y todos los avisos permanezcan con ellas y que no comparta ni
+   publique dichas modificaciones.
+
+3. Restricciones. Sin una licencia escrita y firmada por el Licenciante, Usted
+   no debe:
+   (a) redistribuir, publicar, difundir, replicar o poner a disposición de
+       terceros el Software o cualquier copia modificada o derivada del mismo
+       (crear bifurcaciones o "forks" en GitHub únicamente para ver el código o
+       enviar Pull Requests, según permiten los Términos de Servicio de GitHub,
+       no está prohibido por esta cláusula);
+   (b) vender, sublicenciar, alquilar, arrendar, prestar o comercializar de otro
+       modo el Software;
+   (c) ofrecer el Software o su funcionalidad como servicio alojado o gestionado,
+       ni incluirlo o empaquetarlo en ningún producto o servicio comercial;
+   (d) eliminar, alterar u ocultar cualquier aviso de copyright, NOTICE, licencia
+       o marca contenido o mostrado por el Software;
+   (e) usar los nombres, logotipos o marcas del Licenciante para afirmar o dar a
+       entender respaldo o afiliación, salvo el uso nominativo descrito en
+       TRADEMARKS.md;
+   (f) usar el Software, su código fuente o sus resultados para entrenar, ajustar
+       o evaluar modelos comerciales de aprendizaje automático, ni para
+       desarrollar un producto o servicio que compita con el Software;
+   (g) en la medida en que la ley aplicable lo permita, aplicar ingeniería
+       inversa, descompilar, desensamblar o desofuscar cualquier compilación
+       minificada u ofuscada del Software distribuida por el Licenciante, con el
+       fin de eludir los términos de esta Licencia;
+   (h) usar el Software para auditar, sondear o cargar sitios web que Usted no
+       posea y no esté autorizado a auditar, o en contravención de
+       USAGE_POLICY.md.
+
+4. Titularidad. El Software se licencia, no se vende. El Licenciante conserva
+   todos los derechos, títulos e intereses, incluidos los derechos de propiedad
+   intelectual, sobre el Software. No se otorgan más derechos que los expresamente
+   indicados en esta Licencia.
+
+5. Comentarios. Si Usted aporta sugerencias, informes de errores, parches u otros
+   comentarios, otorga al Licenciante una licencia perpetua, irrevocable,
+   mundial, libre de regalías, transferible y sublicenciable para usarlos,
+   modificarlos e incorporarlos al Software y a otros productos sin obligación
+   alguna hacia Usted. Véase también CONTRIBUTING.md.
+
+6. Exclusión de garantías. EL SOFTWARE SE PROPORCIONA "TAL CUAL" Y "SEGÚN
+   DISPONIBILIDAD", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA, INCLUIDAS
+   LAS DE COMERCIABILIDAD, IDONEIDAD PARA UN FIN DETERMINADO, EXACTITUD Y NO
+   INFRACCIÓN. Los resultados de la auditoría pueden contener falsos positivos o
+   negativos.
+
+7. Limitación de responsabilidad. EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY, EL
+   LICENCIANTE NO SERÁ RESPONSABLE DE DAÑOS INDIRECTOS, INCIDENTALES, ESPECIALES,
+   CONSECUENTES O PUNITIVOS, NI DE LA PÉRDIDA DE BENEFICIOS, INGRESOS, DATOS O
+   REPUTACIÓN, DERIVADOS DEL SOFTWARE O DE ESTA LICENCIA, AUN SI SE HUBIERA
+   ADVERTIDO DE SU POSIBILIDAD. LA RESPONSABILIDAD TOTAL DEL LICENCIANTE NO
+   EXCEDERÁ EL IMPORTE PAGADO POR EL SOFTWARE, QUE ES CERO. Usted es el único
+   responsable de cómo usa el Software, incluido el cumplimiento de los términos
+   de cualquier sitio web, programa de afiliados o ley aplicable a su uso.
+
+8. Terminación. Esta Licencia termina automáticamente, sin aviso, si Usted
+   incumple cualquiera de sus términos. El Licenciante también puede revocarla en
+   cualquier momento mediante aviso escrito, con efecto para el uso futuro. Al
+   terminar, Usted debe dejar de usar el Software y eliminar todas las copias,
+   incluidas las modificadas. Las secciones 3 a 7 y 9 a 12 sobreviven a la
+   terminación.
+
+9. Ley aplicable y tribunales. Esta Licencia se rige por las leyes de la
+   República de Panamá. Los tribunales de la ciudad de Panamá, República de
+   Panamá, tienen jurisdicción exclusiva sobre cualquier controversia derivada de
+   ella, sin perjuicio de las normas imperativas de protección del consumidor que
+   no puedan renunciarse.
+
+10. Acuerdo completo. Esta Licencia, junto con NOTICE, TRADEMARKS.md y
+    USAGE_POLICY.md, constituye el acuerdo completo entre Usted y el Licenciante
+    respecto del Software y sustituye cualquier entendimiento previo sobre él.
+
+11. Divisibilidad. Si alguna disposición se considera inaplicable, se aplicará en
+    la máxima medida permitida y las demás disposiciones seguirán vigentes.
+
+12. Licencias comerciales y otras. Para solicitar derechos no concedidos aquí (por
+    ejemplo, uso comercial o redistribución), consulte LICENSING.md. Ninguna
+    renuncia es efectiva si no consta por escrito y firmada por el Licenciante.
+
+In case of discrepancy between the English and Spanish versions, either version
+may be used to interpret the parties' intent; both are equally authoritative.
+En caso de discrepancia entre las versiones en inglés y en español, cualquiera
+puede usarse para interpretar la intención de las partes; ambas son igualmente
+auténticas.

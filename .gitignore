@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+coverage/
+*.csv
+*.report.json
+.env
+.env.*

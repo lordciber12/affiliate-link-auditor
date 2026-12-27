@@ -1,0 +1,57 @@
+{
+  "name": "affiliate-link-auditor",
+  "version": "1.0.0",
+  "description": "Free, read-only CLI to audit affiliate websites in batch: broken links, missing/empty/placeholder affiliate tags, cross-site links. Zero runtime dependencies.",
+  "bin": {
+    "affiliate-link-auditor": "bin/affiliate-link-auditor.js",
+    "ala": "bin/affiliate-link-auditor.js"
+  },
+  "main": "src/cli.js",
+  "files": [
+    "bin/",
+    "dist/",
+    "src/",
+    "sites.json",
+    "affiliate-rules.json",
+    "LICENSE",
+    "NOTICE",
+    "TRADEMARKS.md",
+    "USAGE_POLICY.md",
+    "LICENSING.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.js --obfuscate",
+    "build:min": "node scripts/build.js",
+    "test": "node --test test/"
+  },
+  "author": "Anthony Atencio / ElementX Corporation",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lordciber12/affiliate-link-auditor.git"
+  },
+  "homepage": "https://github.com/lordciber12/affiliate-link-auditor",
+  "bugs": {
+    "url": "https://github.com/lordciber12/affiliate-link-auditor"
+  },
+  "keywords": [
+    "affiliate",
+    "link-checker",
+    "audit",
+    "broken-links",
+    "amazon-associates",
+    "seo",
+    "cli"
+  ],
+  "private": false,
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "javascript-obfuscator": "5.12.3"
+  }
+}
