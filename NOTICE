@@ -1,0 +1,23 @@
+affiliate-link-auditor
+© 2026 Anthony Atencio / ElementX Corporation. All rights reserved.
+
+Author: Anthony Atencio (Panama)
+Owner:  Anthony Atencio / ElementX Corporation
+
+This software is licensed under the terms in the LICENSE file. It is
+source-available, not open source. See also TERMS.md, PRIVACY.md, DMCA.md and
+AUTHORSHIP.md.
+
+THIRD-PARTY COMPONENTS
+As of this notice, the repository contains no dependency manifest (no
+requirements, package.json, lockfile or similar) and no vendored third-party
+code. No third-party components are therefore listed. If any are added, list
+each with its name, version and licence here.
+
+TRADEMARKS
+"ElementX" and "ElementX Corporation" are names claimed by their owner.
+No trademark registration is asserted unless and until such a name is
+actually registered. Use of these names is not licensed (see LICENSE,
+section 2h).
+
+This notice is informational and is not legal advice.

@@ -1,0 +1,67 @@
+affiliate-link-auditor — Source-Available License (All Rights Reserved)
+
+© 2026 Anthony Atencio / ElementX Corporation. All rights reserved.
+
+This is a proprietary, source-available license. It is NOT an open-source
+license and is not approved by the Open Source Initiative. The source code is
+readable, but readable does not mean free to copy, modify or redistribute.
+
+"Software" means all files in this repository, including source code,
+documentation and any generated records. "Owner" means Anthony Atencio and
+ElementX Corporation. "You" means the person or entity using the Software.
+
+1. GRANT
+   Subject to this license, the Owner grants You a non-exclusive,
+   non-transferable, revocable permission to download and run the Software
+   for personal or internal auditing of websites that You own or are
+   authorised to audit.
+
+2. RESERVED RIGHTS AND RESTRICTIONS
+   All rights not expressly granted are reserved by the Owner. Without the
+   Owner's prior written permission You may NOT:
+   a. redistribute the Software or any copy of it, in whole or in part;
+   b. distribute modified versions or derivative works of the Software;
+   c. sublicense the Software or any rights in it;
+   d. sell, rent, lease or otherwise commercialise the Software;
+   e. host or offer the Software, or its functionality, as a service to
+      third parties;
+   f. remove, alter or obscure any copyright, licence, notice or authorship
+      information;
+   g. decompile, reverse engineer, or remove any obfuscation or protection
+      from the Software, except to the extent applicable law expressly
+      permits despite this restriction;
+   h. use the names "ElementX", "ElementX Corporation", "Anthony Atencio" or
+      any related name, logo or mark, except to identify the Owner as the
+      source of the Software.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. The Owner retains all title,
+   copyright and other intellectual-property rights in the Software.
+   Third-party components, if any, remain under their own licences
+   (see NOTICE).
+
+4. TERMINATION
+   This license terminates automatically and immediately if You breach any
+   of its terms. The Owner may also revoke it at any time by written notice.
+   On termination You must stop using the Software and delete all copies.
+   Sections 2, 3, 5, 6 and 7 survive termination.
+
+5. DISCLAIMER OF WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+   ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND
+   NON-INFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE OWNER SHALL NOT BE LIABLE FOR
+   ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE
+   DAMAGES, OR ANY LOSS OF PROFITS, DATA OR GOODWILL, ARISING OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR ITS USE, EVEN IF ADVISED OF THE
+   POSSIBILITY OF SUCH DAMAGES. You are solely responsible for having
+   permission to audit any website You audit.
+
+7. GENERAL
+   If any provision is held unenforceable, the remainder stays in effect.
+   Governing law and venue are described in TERMS.md.
+
+For commercial or other licensing, contact: selementx12@gmail.com

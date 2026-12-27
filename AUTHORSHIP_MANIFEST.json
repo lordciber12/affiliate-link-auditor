@@ -1,0 +1,21 @@
+{
+  "author": "Anthony Atencio / ElementX Corporation",
+  "file_count": 10,
+  "files": {
+    "AUTHORSHIP.md": "2a61d05b85ca6542410c872e8133bb77c3a4b2d32a1f62980cc8ccf5c9a8f20a",
+    "CONTRIBUTING.md": "e990228f1a7a3f149a321eb9c2e20a828143e5e68e304efe4eefc8750f259659",
+    "COPYRIGHT_HEADERS.md": "6d45621cb679dc57c96081ccdbff596fa46d8537879e6cf7dae310fab9d76047",
+    "DMCA.md": "9bc01e4b4ccd5932e3c0b47212deb4b9dc69bfb56469f0110316108b6c22a9a8",
+    "LICENSE": "74d50e69b2344d832e801bf8c8d845dfdbf0aad8f7dbc6e4c6c59753f5ad169f",
+    "NOTICE": "f7c34c0a74b8091d2749254ad0a50f7baf3c5540c67745ab533ef1d143915709",
+    "PRIVACY.md": "687b576b558966053e1f37ade1a259b30c9d8982110b5df1b16cc8d976b34eec",
+    "README.md": "6f184907366528adf8d5101c7f6611f3cb7e8e2aab99a495213de5c98f396365",
+    "TERMS.md": "40d4e649c9484b10e7c471d5e432be444fd32b4ce6568353af556871f1714988",
+    "scripts/authorship_record.py": "073515d27aa21e1408e5a7ca8d2e94b5aee5df8b9c359976486e05ff2212f902"
+  },
+  "generated_utc": "2026-12-27T22:40:04Z",
+  "hash_algorithm": "SHA-256",
+  "note": "Evidence of creation date/content only; not a copyright registration.",
+  "root_hash": "9d157e6095fab75420379a7e77e79910870675c05cc41bea741f92ad24d34653",
+  "root_hash_method": "sha256 of lines '<sha256>  <path>\\n' sorted by path"
+}
