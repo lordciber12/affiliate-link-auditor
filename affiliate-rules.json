@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "programs": [
+    {
+      "id": "amazon",
+      "description": "Amazon Associates: full product URLs must carry a tag parameter.",
+      "hostPattern": "(^|\\.)amazon\\.[a-z]{2,3}(\\.[a-z]{2})?$",
+      "param": "tag",
+      "required": true
+    },
+    {
+      "id": "amazon-short",
+      "description": "Amazon short links (tag is embedded server-side, cannot be inspected).",
+      "hosts": ["amzn.to", "a.co"],
+      "required": false
+    }
+  ],
+  "genericParams": ["aff", "affid", "aff_id", "affiliate", "partner", "ref", "subid", "clickid"],
+  "placeholderPatterns": [
+    "^tag$",
+    "^your[-_ ]?tag([-_]?\\d+)?$",
+    "^your[-_ ]?(id|affiliate|aff)[-_ ]?(id)?$",
+    "^x{3,}(-\\d+)?$",
+    "^tutag-?\\d*$",
+    "^undefined$",
+    "^null$",
+    "^none$",
+    "^changeme$",
+    "^change[-_ ]me$",
+    "^todo$",
+    "^\\{\\{.*\\}\\}$",
+    "^\\{.*\\}$",
+    "^%7b.*%7d$",
+    "^\\$\\{.*\\}$",
+    "^\\[.*\\]$",
+    "^<.*>$"
+  ],
+  "unverifiedStatuses": [401, 403, 429, 503, 999]
+}

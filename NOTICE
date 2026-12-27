@@ -1,0 +1,19 @@
+affiliate-link-auditor
+Copyright (c) 2026 Anthony Atencio / ElementX Corporation.
+All rights reserved except as granted in LICENSE.
+Unauthorized copying or redistribution is prohibited. See LICENSE.
+
+Owner / Titular: Anthony Atencio / ElementX Corporation (Panama / Panamá)
+Year / Año: 2026
+License / Licencia: ElementX Source-Available License v1.0 (Free Personal Use) - see LICENSE.
+This is NOT open source software. / Este NO es software de código abierto.
+
+Runtime dependencies / Dependencias en tiempo de ejecución: none (zero). The tool
+uses only the Node.js built-in modules (fetch, node:fs, node:path, node:test).
+La herramienta solo usa módulos integrados de Node.js.
+
+"ElementX" and "ElementX Corporation" are claimed as unregistered trademarks
+(see TRADEMARKS.md). / Marcas no registradas (ver TRADEMARKS.md).
+
+This notice must be preserved in all permitted copies.
+Este aviso debe conservarse en todas las copias permitidas.
