@@ -12,6 +12,15 @@ Runtime dependencies / Dependencias en tiempo de ejecución: none (zero). The to
 uses only the Node.js built-in modules (fetch, node:fs, node:path, node:test).
 La herramienta solo usa módulos integrados de Node.js.
 
+Development dependencies / Dependencias de desarrollo (build only, not shipped,
+not needed to run the tool / solo para compilar, no se distribuyen):
+  - esbuild 0.28.2 (and its platform binary @esbuild/linux-x64 0.28.2) - MIT License
+  - javascript-obfuscator 5.12.3 - BSD-2-Clause License
+Their own transitive dependencies are listed with versions in package-lock.json and keep
+their respective licenses. / Sus dependencias transitivas figuran en package-lock.json y
+conservan sus licencias respectivas. The dist/ build is generated from this project's
+sources; it may contain small helper snippets emitted by those build tools.
+
 "ElementX" and "ElementX Corporation" are claimed as unregistered trademarks
 (see TRADEMARKS.md). / Marcas no registradas (ver TRADEMARKS.md).
 

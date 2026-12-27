@@ -129,7 +129,7 @@ test('every JS source and test file carries the authorship header', () => {
       else if (p.endsWith('.js')) files.push(p);
     }
   };
-  for (const d of ['src', 'test', 'bin']) walk(path.join(root, d));
+  for (const d of ['src', 'test', 'bin', 'scripts']) walk(path.join(root, d));
   assert.ok(files.length >= 15);
   for (const f of files) assert.ok(fs.readFileSync(f, 'utf8').slice(0, 400).includes(HEADER), f);
 });
