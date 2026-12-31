@@ -147,6 +147,8 @@ La matriz y los hallazgos entre sitios usan los nombres de `sites.json`; los enl
 
 Código fuente disponible bajo licencia propietaria; **no es open source**. Resumen (no vinculante; mandan los términos completos de [LICENSE](LICENSE)): puedes ejecutar y leer el software gratis para uso personal no comercial y para auditar tus propios sitios, y modificarlo en privado. Sin licencia escrita no puedes redistribuirlo, venderlo, ofrecerlo como servicio, incluirlo en un producto comercial ni quitar los avisos. Para otros usos, ver [LICENSING.md](LICENSING.md). Ver también [NOTICE](NOTICE), [TRADEMARKS.md](TRADEMARKS.md), [USAGE_POLICY.md](USAGE_POLICY.md), [SECURITY.md](SECURITY.md) y [CONTRIBUTING.md](CONTRIBUTING.md).
 
+**Aviso legal:** [TERMS.md](TERMS.md) (términos de uso) · [PRIVACY.md](PRIVACY.md) (privacidad) · [DMCA.md](DMCA.md) (avisos de derechos de autor) · [AUTHORSHIP.md](AUTHORSHIP.md) (registro de autoría) · [COPYRIGHT_HEADERS.md](COPYRIGHT_HEADERS.md) (guía de cabeceras).
+
 «ElementX™» y «ElementX Corporation™» se usan como marcas no registradas (solo ™); no se afirma ningún registro de marca.
 
 ### Minificación y ofuscación
@@ -296,6 +298,8 @@ The matrix and cross-site findings use the names from `sites.json`; links among 
 ## License
 
 Source-available under a proprietary license; **not open source**. Summary (non-binding; the full terms in [LICENSE](LICENSE) control): you may run and read the software for free for personal non-commercial use and to audit your own sites, and modify it privately. Without a written license you may not redistribute it, sell it, offer it as a service, include it in a commercial product or remove its notices. For other uses see [LICENSING.md](LICENSING.md). See also [NOTICE](NOTICE), [TRADEMARKS.md](TRADEMARKS.md), [USAGE_POLICY.md](USAGE_POLICY.md), [SECURITY.md](SECURITY.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+**Legal:** [TERMS.md](TERMS.md) (terms of use) · [PRIVACY.md](PRIVACY.md) (privacy) · [DMCA.md](DMCA.md) (copyright notices) · [AUTHORSHIP.md](AUTHORSHIP.md) (authorship record) · [COPYRIGHT_HEADERS.md](COPYRIGHT_HEADERS.md) (headers guide).
 
 "ElementX™" and "ElementX Corporation™" are used as unregistered trademarks (™ only); no trademark registration is claimed.
 
